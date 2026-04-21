@@ -121,8 +121,8 @@ http://127.0.0.1:8000/buku
 ## 👨‍💻 Developer
 
 * Nama: Zul Hendrik
-* NIM: (isi NIM kamu)
-* Kelas: (isi kelas kamu)
+* NIM: 240180078
+* Kelas: A2
 
 ---
 
